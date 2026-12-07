@@ -1,0 +1,342 @@
+{
+ "seed": 2026,
+ "n": 12,
+ "items": [
+  {
+   "img": "l1.jpg",
+   "truth": "Cedar Apple Rust",
+   "options": [
+    "Apple Scab",
+    "Healthy Raspberry",
+    "Grape Black Rot",
+    "Cedar Apple Rust"
+   ],
+   "level": "medium",
+   "top": [
+    {
+     "name": "Grape Black Rot",
+     "p": 0.66
+    },
+    {
+     "name": "Cedar Apple Rust",
+     "p": 0.212
+    },
+    {
+     "name": "Apple Scab",
+     "p": 0.017
+    }
+   ],
+   "modelRight": false,
+   "inTop3": true,
+   "source": "Apple rust leaf"
+  },
+  {
+   "img": "l2.jpg",
+   "truth": "Potato Early Blight",
+   "options": [
+    "Potato Late Blight",
+    "Tomato Late Blight",
+    "Tomato Early Blight",
+    "Potato Early Blight"
+   ],
+   "level": "high",
+   "top": [
+    {
+     "name": "Potato Early Blight",
+     "p": 0.89
+    },
+    {
+     "name": "Tomato Early Blight",
+     "p": 0.057
+    },
+    {
+     "name": "Potato Late Blight",
+     "p": 0.027
+    }
+   ],
+   "modelRight": true,
+   "inTop3": true,
+   "source": "Potato leaf early blight"
+  },
+  {
+   "img": "l3.jpg",
+   "truth": "Healthy Peach",
+   "options": [
+    "Healthy Blueberry",
+    "Healthy Tomato",
+    "Healthy Peach",
+    "Healthy Apple"
+   ],
+   "level": "high",
+   "top": [
+    {
+     "name": "Healthy Peach",
+     "p": 0.926
+    },
+    {
+     "name": "Healthy Blueberry",
+     "p": 0.006
+    },
+    {
+     "name": "Healthy Apple",
+     "p": 0.004
+    }
+   ],
+   "modelRight": true,
+   "inTop3": true,
+   "source": "Peach leaf"
+  },
+  {
+   "img": "l4.jpg",
+   "truth": "Tomato Bacterial Spot",
+   "options": [
+    "Tomato Septoria Leaf Spot",
+    "Tomato Bacterial Spot",
+    "Corn Common Rust",
+    "Potato Early Blight"
+   ],
+   "level": "high",
+   "top": [
+    {
+     "name": "Corn Common Rust",
+     "p": 0.839
+    },
+    {
+     "name": "Tomato Septoria Leaf Spot",
+     "p": 0.039
+    },
+    {
+     "name": "Tomato Bacterial Spot",
+     "p": 0.029
+    }
+   ],
+   "modelRight": false,
+   "inTop3": true,
+   "source": "Tomato leaf bacterial spot"
+  },
+  {
+   "img": "l5.jpg",
+   "truth": "Healthy Apple",
+   "options": [
+    "Healthy Apple",
+    "Potato Late Blight",
+    "Healthy Cherry",
+    "Healthy Blueberry"
+   ],
+   "level": "high",
+   "top": [
+    {
+     "name": "Healthy Apple",
+     "p": 0.861
+    },
+    {
+     "name": "Healthy Cherry",
+     "p": 0.088
+    },
+    {
+     "name": "Healthy Blueberry",
+     "p": 0.004
+    }
+   ],
+   "modelRight": true,
+   "inTop3": true,
+   "source": "Apple leaf"
+  },
+  {
+   "img": "l6.jpg",
+   "truth": "Tomato Early Blight",
+   "options": [
+    "Tomato Early Blight",
+    "Tomato Bacterial Spot",
+    "Tomato Septoria Leaf Spot",
+    "Potato Early Blight"
+   ],
+   "level": "medium",
+   "top": [
+    {
+     "name": "Tomato Early Blight",
+     "p": 0.727
+    },
+    {
+     "name": "Potato Early Blight",
+     "p": 0.15
+    },
+    {
+     "name": "Tomato Bacterial Spot",
+     "p": 0.026
+    }
+   ],
+   "modelRight": true,
+   "inTop3": true,
+   "source": "Tomato Early blight leaf"
+  },
+  {
+   "img": "l7.jpg",
+   "truth": "Squash Powdery Mildew",
+   "options": [
+    "Healthy Tomato",
+    "Tomato Leaf Mold",
+    "Grape Black Rot",
+    "Squash Powdery Mildew"
+   ],
+   "level": "high",
+   "top": [
+    {
+     "name": "Squash Powdery Mildew",
+     "p": 0.914
+    },
+    {
+     "name": "Tomato Leaf Mold",
+     "p": 0.036
+    },
+    {
+     "name": "Grape Black Rot",
+     "p": 0.006
+    }
+   ],
+   "modelRight": true,
+   "inTop3": true,
+   "source": "Squash Powdery mildew leaf"
+  },
+  {
+   "img": "l8.jpg",
+   "truth": "Corn Common Rust",
+   "options": [
+    "Corn Northern Leaf Blight",
+    "Cedar Apple Rust",
+    "Corn Common Rust",
+    "Cherry Powdery Mildew"
+   ],
+   "level": "high",
+   "top": [
+    {
+     "name": "Corn Common Rust",
+     "p": 0.961
+    },
+    {
+     "name": "Corn Northern Leaf Blight",
+     "p": 0.005
+    },
+    {
+     "name": "Cedar Apple Rust",
+     "p": 0.002
+    }
+   ],
+   "modelRight": true,
+   "inTop3": true,
+   "source": "Corn rust leaf"
+  },
+  {
+   "img": "l9.jpg",
+   "truth": "Cedar Apple Rust",
+   "options": [
+    "Potato Early Blight",
+    "Healthy Apple",
+    "Apple Scab",
+    "Cedar Apple Rust"
+   ],
+   "level": "high",
+   "top": [
+    {
+     "name": "Cedar Apple Rust",
+     "p": 0.99
+    },
+    {
+     "name": "Apple Scab",
+     "p": 0.001
+    },
+    {
+     "name": "Healthy Apple",
+     "p": 0.001
+    }
+   ],
+   "modelRight": true,
+   "inTop3": true,
+   "source": "Apple rust leaf"
+  },
+  {
+   "img": "l10.jpg",
+   "truth": "Healthy Blueberry",
+   "options": [
+    "Healthy Soybean",
+    "Potato Late Blight",
+    "Healthy Blueberry",
+    "Healthy Potato"
+   ],
+   "level": "medium",
+   "top": [
+    {
+     "name": "Healthy Blueberry",
+     "p": 0.706
+    },
+    {
+     "name": "Healthy Soybean",
+     "p": 0.131
+    },
+    {
+     "name": "Healthy Potato",
+     "p": 0.032
+    }
+   ],
+   "modelRight": true,
+   "inTop3": true,
+   "source": "Blueberry leaf"
+  },
+  {
+   "img": "l11.jpg",
+   "truth": "Healthy Apple",
+   "options": [
+    "Healthy Bell Pepper",
+    "Healthy Blueberry",
+    "Cedar Apple Rust",
+    "Healthy Apple"
+   ],
+   "level": "high",
+   "top": [
+    {
+     "name": "Healthy Blueberry",
+     "p": 0.843
+    },
+    {
+     "name": "Healthy Apple",
+     "p": 0.062
+    },
+    {
+     "name": "Cedar Apple Rust",
+     "p": 0.007
+    }
+   ],
+   "modelRight": false,
+   "inTop3": true,
+   "source": "Apple leaf"
+  },
+  {
+   "img": "l12.jpg",
+   "truth": "Tomato Yellow Leaf Curl Virus",
+   "options": [
+    "Tomato Mosaic Virus",
+    "Tomato Yellow Leaf Curl Virus",
+    "Tomato Bacterial Spot",
+    "Tomato Leaf Mold"
+   ],
+   "level": "high",
+   "top": [
+    {
+     "name": "Tomato Yellow Leaf Curl Virus",
+     "p": 0.869
+    },
+    {
+     "name": "Tomato Mosaic Virus",
+     "p": 0.084
+    },
+    {
+     "name": "Tomato Leaf Mold",
+     "p": 0.006
+    }
+   ],
+   "modelRight": true,
+   "inTop3": true,
+   "source": "Tomato leaf yellow virus"
+  }
+ ]
+}
